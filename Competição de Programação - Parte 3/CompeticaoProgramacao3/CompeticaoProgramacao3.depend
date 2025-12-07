@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1669773819 source:g:\meu drive\ufca\semestres\1 semestre\cc0003 - introdu«√o ¿ ci ncia da computa«√o\atividades\competiÁ„o de programaÁ„o - parte 3\competicaoprogramacao3\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<locale.h>
+	<ctype.h>
+
